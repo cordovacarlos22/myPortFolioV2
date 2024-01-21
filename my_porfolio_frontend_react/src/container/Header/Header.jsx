@@ -3,6 +3,7 @@ import './Header.scss'
 import { motion } from 'framer-motion'
 import { images } from '../../constans'
 import  AppWraper  from '../../wrapper/AppWrapper'
+import profile from '../../assets/profile.png'
 const Header = () => {
 
   const scaleVariants = {
@@ -63,7 +64,7 @@ const Header = () => {
         transition={{ duration: 0.5, delayChildren: 0.5 }}
         className="app__header-img"
       >
-        <img id="profile" src="https://i.postimg.cc/d37w44CR/profile.png" alt="profile_bg"></img>
+        <img id="profile" src={profile} alt="profile_bg"></img>
         <motion.img
           whileInView={{
             scale: [0, 1]

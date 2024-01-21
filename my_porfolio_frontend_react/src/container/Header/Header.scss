@@ -176,12 +176,13 @@
     width: 100%;
     object-fit: contain;
     z-index: 1;
-
+    
   }
 
   #profile{
     width: 20rem;
     height: 20rem;
+    
   }
 
   .overlay_circle {
@@ -189,9 +190,10 @@
     left: 0;
     right: 0;
     bottom: 0;
+    top:5;
     z-index: 0;
-    width: 20rem;
-    height: 20rem;
+    width: 22rem;
+    height: 22rem;
   }
 
   @media screen and (max-width: 1200px) {
