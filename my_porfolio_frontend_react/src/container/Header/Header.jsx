@@ -3,7 +3,7 @@ import './Header.scss'
 import { motion } from 'framer-motion'
 import { images } from '../../constans'
 import  AppWraper  from '../../wrapper/AppWrapper'
-import profile from '../../assets/profile.png'
+import profile from '../../assets/profile.webp'
 const Header = () => {
 
   const scaleVariants = {
