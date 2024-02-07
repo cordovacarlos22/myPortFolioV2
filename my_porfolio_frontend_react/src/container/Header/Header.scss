@@ -182,7 +182,6 @@
   #profile{
     width: 40rem;
     height: 40rem;
-    
   }
 
   .overlay_circle {
@@ -204,17 +203,31 @@
 
   }
 
-  @media screen and (max-width: 720px) {
-  #profile{
-    width: 30rem;
-    height: 30rem;
-    
-  } }
-
-    @media screen and (max-width: 340px) {
+  @media screen and (max-width: 750px) {
   #profile{
     width: 20rem;
     height: 20rem;
+    
+  } 
+   .overlay_circle {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top:2;
+    z-index: 0;
+    width: 15rem;
+    height: 15rem;
+    
+
+  }
+
+}
+
+    @media screen and (max-width: 340px) {
+  #profile{
+    width: 15rem;
+    height: 15rem;
 
   }
 
@@ -225,8 +238,8 @@
     bottom: 0;
     top:2;
     z-index: 0;
-    width: 20rem;
-    height: 20rem;
+    width: 10rem;
+    height: 10rem;
     
 
   }
