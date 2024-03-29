@@ -180,8 +180,15 @@
   }
 
   #profile{
+   
+  -webkit-mask-image: linear-gradient(black 90% , transparent );
+  mask-image: linear-gradient(  black 90% , transparent  );
+
     width: 40rem;
     height: 40rem;
+
+    
+    
   }
 
   .overlay_circle {
